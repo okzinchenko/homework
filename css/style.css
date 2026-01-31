@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+}
+
+.body {
+  font-family: Tahoma, sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 13px;
+  color: #3d3d3d;
+}
+
+.form {
+  width: 300px;
+  padding: 50px 100px 40px;
+  border-bottom: 10px solid #46a358;
+}
+
+.form-enter {
+  margin-bottom: 14px;
+}
+
+.btn {
+  background: none;
+  border: none;
+  line-height: 16px;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 40px;
+  color: #3d3d3d;
+}
+
+.form-btn-register {
+  color: #46a358;
+}
+
+.form-wrap {
+  margin-bottom: 16px;
+  color: #eaeaea;
+}
+
+.form-item {
+  border-radius: 5px #eaeaea;
+  width: 300px;
+  height: 40px;
+}
+
+.btn-main {
+  background-color: #46a358;
+  width: 300px;
+  height: 45px;
+  border-radius: 5px;
+  margin: 41px auto 36px auto;
+  border: none;
+}
+
+.form-par-register {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.form-btn-google {
+  width: 300px;
+  height: 40px;
+  margin-bottom: 15px;
+  background: none;
+  border-radius: 5px;
+  border: 1px solid #eaeaea;
+}
+
+.form-btn-fb {
+  width: 300px;
+  height: 40px;
+  background: none;
+  border-radius: 5px;
+  border: 1px solid #eaeaea;
+}

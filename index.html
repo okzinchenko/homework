@@ -6,39 +6,55 @@
     <link rel="stylesheet" href="css/style.css" />
     <title>Document</title>
   </head>
-  <body>
-    <form action="#">
-      <button type="button">Login</button>
-      <button type="button">Register</button>
+  <body class="body">
+    <form class="form" action="#">
+      <button class="btn form-btn-login" type="button">Login</button>
+      <button class="btn form-btn-register" type="button">Register</button>
 
-      <p>Enter your email and password to register.</p>
-      <p>
-        <input type="text" name="username" placeholder="Username" />
-      </p>
-      <p>
+      <p class="form-enter">Enter your email and password to register.</p>
+      <p class="form-wrap">
         <input
+          class="form-item"
+          type="text"
+          name="username"
+          placeholder="Username"
+        />
+      </p>
+      <p class="form-wrap">
+        <input
+          class="form-item"
           type="email"
           name="email"
           placeholder="Enter your email address"
         />
       </p>
-      <p>
-        <input type="password" name="password" placeholder="Password" />
-      </p>
-      <p>
+      <p class="form-wrap">
         <input
+          class="form-item"
+          type="password"
+          name="password"
+          placeholder="Password"
+        />
+      </p>
+      <p class="form-wrap">
+        <input
+          class="form-item"
           type="password"
           name="con-password"
           placeholder="Confirm Password"
         />
       </p>
-      <button type="submit">Register</button>
-      <p>Or register with</p>
+      <button class="btn-main" type="submit">Register</button>
+      <p class="form-par-register">Or register with</p>
       <p>
-        <button type="button">Continue with Google</button>
+        <button class="form-btn-google" type="button">
+          Continue with Google
+        </button>
       </p>
       <p>
-        <button type="button">Continue with Facebook</button>
+        <button class="form-btn-fb" type="button">
+          Continue with Facebook
+        </button>
       </p>
     </form>
   </body>
